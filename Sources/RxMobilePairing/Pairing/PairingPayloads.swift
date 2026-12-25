@@ -65,17 +65,17 @@ public struct PushTokenPayload: Codable, Sendable, Equatable {
 }
 
 public struct PingPayload: Codable, Sendable, Equatable {
-    public let sentAt: Date
+    public let t: Date
 
-    public init(sentAt: Date = .now) {
-        self.sentAt = sentAt
+    public init(t: Date = .now) {
+        self.t = t
     }
 }
 
 public struct PongPayload: Codable, Sendable, Equatable {
-    public let echoedAt: Date
+    public let t: Date
 
-    public init(echoedAt: Date) {
-        self.echoedAt = echoedAt
+    public init(t: Date = .now) {
+        self.t = t
     }
 }

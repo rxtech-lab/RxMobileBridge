@@ -108,7 +108,7 @@ public final class ComposerVoiceSession {
             mode = .idle
             return
         }
-        recordedLevels = Self.downsample(speech.history, to: 36)
+        recordedLevels = Self.downsample(speech.history, to: 32)
         mode = .review
         didReview()
     }
